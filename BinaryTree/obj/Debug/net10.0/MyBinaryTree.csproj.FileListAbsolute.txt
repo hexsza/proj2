@@ -1,0 +1,12 @@
+C:\Users\Comp\source\repos\mt448\HrantProj\BinaryTree\bin\Debug\net10.0\MyBinaryTree.deps.json
+C:\Users\Comp\source\repos\mt448\HrantProj\BinaryTree\bin\Debug\net10.0\MyBinaryTree.dll
+C:\Users\Comp\source\repos\mt448\HrantProj\BinaryTree\bin\Debug\net10.0\MyBinaryTree.pdb
+C:\Users\Comp\source\repos\mt448\HrantProj\BinaryTree\obj\Debug\net10.0\MyBinaryTree.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Comp\source\repos\mt448\HrantProj\BinaryTree\obj\Debug\net10.0\MyBinaryTree.AssemblyInfoInputs.cache
+C:\Users\Comp\source\repos\mt448\HrantProj\BinaryTree\obj\Debug\net10.0\MyBinaryTree.AssemblyInfo.cs
+C:\Users\Comp\source\repos\mt448\HrantProj\BinaryTree\obj\Debug\net10.0\MyBinaryTree.csproj.CoreCompileInputs.cache
+C:\Users\Comp\source\repos\mt448\HrantProj\BinaryTree\obj\Debug\net10.0\MyBinaryTree.dll
+C:\Users\Comp\source\repos\mt448\HrantProj\BinaryTree\obj\Debug\net10.0\refint\MyBinaryTree.dll
+C:\Users\Comp\source\repos\mt448\HrantProj\BinaryTree\obj\Debug\net10.0\MyBinaryTree.pdb
+C:\Users\Comp\source\repos\mt448\HrantProj\BinaryTree\obj\Debug\net10.0\ref\MyBinaryTree.dll
+C:\Users\Comp\source\repos\mt448\HrantProj\BinaryTree\obj\Debug\net10.0\MyBinaryTree.sourcelink.json
